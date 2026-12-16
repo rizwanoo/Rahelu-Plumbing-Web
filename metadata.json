@@ -1,0 +1,6 @@
+{
+  "name": "Rahelu Plumbing & Heating Ltd.",
+  "description": "Established in 1996 in Surrey, BC — Residential, commercial, and industrial plumbing, heating, gas fitting, fire sprinklers, ventilation, and plumbing supply showroom.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
